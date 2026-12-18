@@ -24,3 +24,8 @@ docker run -d --name mohaa -p 12203:12203/udp -p 12300:12300/udp \
 | `TARGET_GAME` | `0` | 0 Allied Assault, 1 Spearhead, 2 Breakthrough |
 | `HOSTNAME` | `MoH:AA` | Server name |
 | `EXTRA_ARGS` | | Extra `+set`/`+exec` arguments |
+
+## Bots
+
+OpenMoHAA 0.82+ has multiplayer bots. In `server.cfg` (before the `map` line): `set sv_maxbots 12` (slots reserved for bots) and `set sv_minPlayers 6` (bots fill each team up to this many players). Bots navigate poorly around vehicles, so use a lower fill on objective maps. Bots are not listed in `getstatus` replies.
+
